@@ -1,5 +1,5 @@
 SEND CLIENT HELLO
-received 401 bytes
+received 402 bytes
 RECV SERVER HELLO
 SEND DATA PT 500 CT 512
 received 572 bytes
